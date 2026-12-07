@@ -1,6 +1,6 @@
 # Hi, I'm Anas Fawaz 👋
 
-**Full-Stack .NET & React Developer | Health-tech & EdTech systems in production**
+**Full-Stack Developer | I build, test, deploy and maintain production systems**
 
 I build software systems with a focus on backend development, database design, interfaces, application architecture, and maintainable code.
 
